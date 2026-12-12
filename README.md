@@ -164,8 +164,8 @@ npm run dev
 
 ### 5. Default Login
 
-- **Email**: superadmin@gims.gov
-- **Password**: admin123
+- **Email**: **************
+- **Password**: ********
 
 > **Note**: Only the SUPER_ADMIN user is seeded on first run. Create ADMIN, DEPARTMENT_HEAD, and OFFICER accounts via the Users page after logging in as SUPER_ADMIN.
 
@@ -178,11 +178,11 @@ npm run dev
 | `APP_ENV` | Environment mode (`development` or `production`) | `development` | No |
 | `APP_PORT` | HTTP server port | `8000` | No |
 | `DB_HOST` | PostgreSQL host | `localhost` | **Yes** |
-| `DB_PORT` | PostgreSQL port | `5432` | **Yes** |
+| `DB_PORT` | PostgreSQL port | `*****` | **Yes** |
 | `DB_USER` | Database user | `postgres` | **Yes** |
 | `DB_PASSWORD` | Database password | — | **Yes** |
 | `DB_NAME` | Database name | `gims_db` | **Yes** |
-| `DB_SSL_MODE` | SSL mode (`disable`, `require`, `verify-full`) | `disable` | No |
+| `DB_SSL_MODE` | SSL mode (`disable`, `require`, `verify-full`) | `--------` | No |
 | `JWT_SECRET` | JWT signing secret (≥32 chars for production) | — | **Yes** |
 | `JWT_EXPIRE_HOURS` | Token expiration in hours | `24` | No |
 | `CORS_ORIGIN` | Frontend origin for CORS | `http://localhost:5173` | **Yes** |
